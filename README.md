@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Stripe Workbench](https://stripe.com)**  
-
-  Built-in developer debugging and observability console inside the Stripe Dashboard offering real-time API request/response inspection, webhook delivery logs, event sandboxes, and latency breakdowns.
-
-
-
-- **[Datadog](https://datadoghq.com)**  
-
-  Full-stack cloud monitoring and debugging platform unifying APM distributed tracing, log management, real-user monitoring (RUM), session replay, continuous profiling, and synthetic API tests.
-
-
-
-- **[Sentry](https://sentry.io)**  
-
-  Developer-first application monitoring and error tracking platform providing detailed stack traces, release health, distributed performance tracing, session replay, and automated root-cause analysis.
-
-
-
-- **[New Relic](https://newrelic.com)**  
-
-  All-in-one observability platform delivering code-level diagnostics, distributed tracing, log analytics, browser monitoring, and AI-assisted anomaly detection across modern stacks.
-
-
-
-- **[Postman (Monitors & API Debugging)](https://postman.com)**  
-
-  Collaborative API development and debugging platform featuring real-time HTTP/GraphQL/gRPC request inspection, console debugging, mock servers, and scheduled synthetic API monitors.
-
-
-
-- **[Honeycomb](https://honeycomb.io)**  
-
-  High-cardinality observability and distributed tracing platform built around wide events and OpenTelemetry to help developers debug complex production microservices in real time.
-
-
-
-- **[LogRocket](https://logrocket.com)**  
-
-  Frontend application monitoring and session replay platform combining pixel-perfect DOM playback with Redux/state inspection, network request logs, console errors, and performance telemetry.
-
-
-
-- **[Checkly](https://checklyhq.com)**  
-
-  Monitoring-as-code platform allowing developers to run Playwright-based synthetic browser checks and API assertions globally from CI/CD and production schedules.
-
-
-
-- **[Better Stack](https://betterstack.com)**  
-
-  Modern developer observability platform combining fast SQL-queryable log management (Logtail), uptime monitoring, incident on-call scheduling, and status pages.
-
-
-
-- **[Grafana Cloud](https://grafana.com)**  
-
-  Managed composable observability stack uniting Grafana dashboards, Prometheus/Mimir metrics, Loki logs, Tempo distributed traces, Pyroscope profiling, and k6 synthetic testing.
+| Product | Description | Pricing (Starting Paid Tier) | Free Tier Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Stripe Workbench](https://stripe.com)** | Built-in developer debugging and observability console inside the Stripe Dashboard offering real-time API request/response inspection, webhook delivery logs, event sandboxes, and latency breakdowns. | Included with Stripe account (no separate Workbench fee; standard payment processing starts at 2.9% + $0.30/txn) | Free forever with any Stripe account; no monthly platform fee or separate Workbench usage cap | ~$159B valuation (~$5B–$7B net revenue) |
+| **[Datadog](https://datadoghq.com)** | Full-stack cloud monitoring and debugging platform unifying APM distributed tracing, log management, real-user monitoring (RUM), session replay, continuous profiling, and synthetic API tests. | Pro starts at $15/host/month (annual) or $18 on-demand for Infrastructure; APM starts at $36/host/month | Free forever for up to 5 hosts with 1-day metric retention (14-day full-platform free trial available) | ~$60B market cap (~$4.3B TTM revenue) |
+| **[Grafana Cloud](https://grafana.com)** | Managed composable observability stack uniting Grafana dashboards, Prometheus/Mimir metrics, Loki logs, Tempo distributed traces, Pyroscope profiling, and k6 synthetic testing. | Pro starts at $19/month base + usage-based rates | Free forever: 10,000 active metric series, 50 GB logs/traces/profiles per month, 14-day retention, up to 3 active users | $9B valuation ($600M+ ARR) |
+| **[New Relic](https://newrelic.com)** | All-in-one observability platform delivering code-level diagnostics, distributed tracing, log analytics, browser monitoring, and AI-assisted anomaly detection across modern stacks. | Standard/Pro starts at $0.40/GB for data ingest beyond free tier + per-user seat fees | Free forever: 100 GB/month data ingest, 1 Full Platform user, unlimited basic users, 8-day retention, 500 synthetic checks/month | $6.5B valuation (~$1B ARR) |
+| **[Postman (Monitors & API Debugging)](https://postman.com)** | Collaborative API development and debugging platform featuring real-time HTTP/GraphQL/gRPC request inspection, console debugging, mock servers, and scheduled synthetic API monitors. | Solo starts at $9/month (annual); Team starts at $19/user/month (annual) | Free forever: 1 user only, 10,000 Postman API calls/month, up to 5 integrations, ~1,000 monitor calls/month | $5.6B valuation (~$310M+ est. revenue) |
+| **[Sentry](https://sentry.io)** | Developer-first application monitoring and error tracking platform providing detailed stack traces, release health, distributed performance tracing, session replay, and automated root-cause analysis. | Team starts at $26/month (annual) or $29/month (monthly) for 50,000 error events | Free forever (Developer plan): 1 user, 5,000 error events/month, 5M tracing spans, 50 session replays, 5 GB logs, 30-day lookback | $3B valuation (~$100M–$130M+ est. ARR) |
+| **[LogRocket](https://logrocket.com)** | Frontend application monitoring and session replay platform combining pixel-perfect DOM playback with Redux/state inspection, network request logs, console errors, and performance telemetry. | Core starts at $83–$99/month for 10,000 sessions/month | Free forever: 1,000 sessions/month, 30-day data retention, unlimited analytics/error events | ~$1.1B–$1.6B est. valuation (~$110M–$194M est. ARR) |
+| **[Honeycomb](https://honeycomb.io)** | High-cardinality observability and distributed tracing platform built around wide events and OpenTelemetry to help developers debug complex production microservices in real time. | Pro starts at $150/month for 50M events/month | Free forever: up to 20M events/month, 100M time-series data points/month, unlimited seats and queries | $480M valuation (~$27M–$43.6M est. ARR) |
+| **[Checkly](https://checklyhq.com)** | Monitoring-as-code platform allowing developers to run Playwright-based synthetic browser checks and API assertions globally from CI/CD and production schedules. | Starter starts at $24/month (annual) | Free forever (Hobby plan): up to 10 uptime monitors, 2-minute check frequency, 6 public locations, 7-day raw data retention | ~$80M est. valuation ($32.3M total funding) |
+| **[Better Stack](https://betterstack.com)** | Modern developer observability platform combining fast SQL-queryable log management (Logtail), uptime monitoring, incident on-call scheduling, and status pages. | Starts at $24–$29/month (annual/monthly); responder seats from $29/user/month | Free forever: up to 10 monitors (3-minute interval), 1 status page, 1–3 GB logs with 3-day retention | ~$50M–$100M est. valuation (~$3M–$4M est. ARR) |
 
 
 
