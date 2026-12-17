@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#131c3a"/>
+      <stop offset="100%" stop-color="#0e172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- Dynamic Glowing Orbs (Background) -->
+  <circle cx="220" cy="160" r="180" fill="url(#glow1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;120;160" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="960" cy="180" r="200" fill="url(#glow2)">
+    <animate attributeName="cx" values="960;900;960" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="180;210;180" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Dynamic Telemetry / Trace Pulse Line (Background) -->
+  <path d="M 0 250 L 180 250 L 210 210 L 240 280 L 270 190 L 300 250 L 520 250 L 550 220 L 580 265 L 610 205 L 640 250 L 880 250 L 910 215 L 940 275 L 970 195 L 1000 250 L 1200 250"
+        fill="none" stroke="url(#accentGrad)" stroke-width="2.5" opacity="0.35" stroke-dasharray="12 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="2s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Floating Status Nodes (Background) -->
+  <circle cx="140" cy="70" r="4" fill="#38bdf8" opacity="0.7">
+    <animate attributeName="opacity" values="0.3;0.9;0.3" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1050" cy="80" r="5" fill="#c084fc" opacity="0.7">
+    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1110" cy="240" r="3.5" fill="#34d399" opacity="0.7">
+    <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Foreground Title & Subtitle (Always on top) -->
+  <g>
+    <rect x="60" y="65" width="1080" height="190" rx="12" fill="#0b1021" fill-opacity="0.55" stroke="#334155" stroke-width="1"/>
+    <text x="600" y="135" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Developer Monitoring &amp; Debugging
+    </text>
+    <text x="600" y="180" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="url(#accentGrad)">
+      Observability • Distributed Tracing • Error Tracking • Session Replay • API &amp; Webhook Debugging
+    </text>
+    <text x="600" y="218" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">
+      Curated SaaS Platforms &amp; Open-Source GitHub Projects for Modern Engineering Teams
+    </text>
+  </g>
+</svg>

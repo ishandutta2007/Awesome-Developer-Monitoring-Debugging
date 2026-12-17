@@ -1,46 +1,46 @@
-# Awesome-Developer-Monitoring-Debugging
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Developer Monitoring & Debugging Banner" width="100%" />
+</p>
 
-## Top Developer Monitoring & Debugging Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" />
+  <img src="https://img.shields.io/badge/Observability-OpenTelemetry-blue.svg?style=flat-square" alt="Observability OpenTelemetry" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Developer Monitoring & Debugging
 
+## 🔍 Top Developer Monitoring, Observability & Debugging Ecosystem
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
-*Focused on Distributed Tracing, Error & Crash Tracking, Session Replay, API & Webhook Debugging, Synthetic Monitoring & Developer Observability*  
-
+**Curated List of SaaS/Commercial Platforms & Open-Source GitHub Projects**  
+*Focused on Distributed Tracing, Error & Crash Tracking, Session Replay, API & Webhook Debugging, Synthetic Monitoring, Continuous Profiling & Developer Observability (OpenTelemetry)*  
 **Last updated: December 2026**
 
-
-
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Developer Monitoring & Debugging**. These tools help software engineers inspect real-time API request/response logs, debug webhooks locally, capture stack traces and exceptions, trace distributed microservice spans (OpenTelemetry), replay frontend user sessions, run synthetic uptime checks, and pinpoint latency bottlenecks across full-stack applications.
-
-
-
-**Examples** include Stripe Workbench, Datadog, Sentry, New Relic, Postman, Honeycomb, LogRocket, Checkly, Better Stack, and Grafana Cloud (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, OpenTelemetry-native observability stacks, error tracking, session replay, webhook inspection, and synthetic monitoring — ideal for full-stack developers, backend engineers, SREs, and DevOps teams.
-
-
+This repository tracks notable **SaaS/commercial observability platforms** and **open-source GitHub projects** for **Developer Monitoring & Debugging**. These tools help software engineers, SREs, and DevOps teams inspect real-time API request/response logs, debug webhooks locally, capture stack traces and exceptions, trace distributed microservice spans (OpenTelemetry), replay frontend user sessions, run synthetic uptime checks, and pinpoint latency bottlenecks across full-stack and AI/LLM applications.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+---
 
+## 📑 Table of Contents
 
-## Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+---
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global observability and developer monitoring market is estimated at **$2.9 billion to $11.7 billion** (2025–2026, growing at ~11%–15.6% CAGR), driven by cloud-native microservices, OpenTelemetry adoption, and AI/LLM workload tracing. The market is **concentrated at the top** among enterprise suite leaders (such as Datadog, Dynatrace, and New Relic), yet **moderately-to-highly fragmented** across specialized categories—including open-source observability, session replay, synthetic monitoring, and API/webhook debugging—where teams frequently combine multiple best-of-breed tools.
 
-- [Disclaimer](#disclaimer)
+---
 
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing (Starting Paid Tier) | Free Tier Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,142 +55,115 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Checkly](https://checklyhq.com)** | Monitoring-as-code platform allowing developers to run Playwright-based synthetic browser checks and API assertions globally from CI/CD and production schedules. | Starter starts at $24/month (annual) | Free forever (Hobby plan): up to 10 uptime monitors, 2-minute check frequency, 6 public locations, 7-day raw data retention | ~$80M est. valuation ($32.3M total funding) |
 | **[Better Stack](https://betterstack.com)** | Modern developer observability platform combining fast SQL-queryable log management (Logtail), uptime monitoring, incident on-call scheduling, and status pages. | Starts at $24–$29/month (annual/monthly); responder seats from $29/user/month | Free forever: up to 10 monitors (3-minute interval), 1 status page, 1–3 GB logs with 3-day retention | ~$50M–$100M est. valuation (~$3M–$4M est. ARR) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted descending by GitHub star count. Click any star badge to view its stargazers!*
 
-
-
-- **[SigNoz](https://github.com)**  
-
-  Open-source, OpenTelemetry-native APM and observability platform built on ClickHouse unifying distributed traces, logs, metrics, and exception tracking as a self-hosted alternative to Datadog and New Relic.
-
-
-
-- **[GlitchTip](https://gitlab.com)**  
-
-  Lightweight, open-source error tracking, uptime monitoring, and performance alerting platform designed as a simple, Sentry-SDK-compatible alternative.
-
-
-
-- **[Sentry (Self-Hosted Open-Source Core)](https://github.com)**  
-
-  Industry-standard open-source error monitoring and performance debugging platform capturing stack traces, breadcrumbs, and profiling data across 100+ languages and frameworks.
-
-
-
-- **[Jaeger](https://github.com)**  
-
-  CNCF graduated open-source distributed tracing system originally created at Uber for monitoring and troubleshooting complex microservices architectures, root-cause analysis, and latency optimization.
-
-
-
-- **[OpenTelemetry (OTel Collector & SDKs)](https://github.com)**  
-
-  CNCF vendor-neutral open-source observability framework providing unified APIs, SDKs, and collectors for instrumenting and exporting traces, metrics, and logs.
-
-
-
-- **[Grafana Tempo](https://github.com)**  
-
-  High-scale, open-source distributed tracing backend requiring only object storage (S3/GCS/MinIO) and integrating seamlessly with Grafana, Loki, and Prometheus.
-
-
-
-- **[Grafana Loki](https://github.com)**  
-
-  Horizontally scalable, multi-tenant open-source log aggregation system inspired by Prometheus that indexes only metadata labels for fast, cost-effective developer log debugging.
-
-
-
-- **[Grafana Pyroscope](https://github.com)**  
-
-  Open-source continuous profiling platform enabling developers to capture and visualize CPU, memory, and goroutine flame graphs down to exact lines of code in production.
-
-
-
-- **[OpenReplay](https://github.com)**  
-
-  Self-hosted, open-source session replay and developer debugging suite recording user sessions alongside network payloads, console logs, state stores, and performance metrics.
-
-
-
-- **[Highlight.io](https://github.com)**  
-
-  Open-source, full-stack monitoring platform combining session replay, error monitoring, logging, and OpenTelemetry tracing in a unified developer workspace.
-
-
-
-- **[HyperDX](https://github.com)**  
-
-  Open-source developer-friendly observability platform built on ClickHouse and OpenTelemetry that correlates session replays, logs, traces, and metrics in one interface.
-
-
-
-- **[Uptime Kuma](https://github.com)**  
-
+- **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** [![GitHub stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
   Easy-to-use, self-hosted open-source monitoring tool supporting HTTP(s), TCP, Ping, DNS, Docker container checks, and 90+ notification integrations.
 
-
-
-- **[Gatus](https://github.com)**  
-
-  Developer-oriented open-source health dashboard and automated synthetic monitoring service configured via YAML to assert HTTP status codes, response times, JSON payloads, and TLS certificates.
-
-
-
-- **[Webhook.site / Svix (Webhook Debugging & Delivery)](https://github.com)**  
-
-  Open-source enterprise-grade webhook sending and debugging service providing payload inspection, automatic retries, signature verification, and local forwarding.
-
-
-
-- **[mitmproxy](https://github.com)**  
-
-  Interactive, SSL/TLS-capable open-source intercepting HTTP/HTTPS proxy with terminal, web, and Python scripting interfaces for inspecting and replaying API traffic in real time.
-
-
-
-- **[Bruno](https://github.com)**  
-
-  Fast, Git-friendly, offline-first open-source API client storing requests in plain-text `.bru` files for local API debugging and automated assertion testing.
-
-
-
-- **[Hoppscotch](https://github.com)**  
-
-  Lightweight, open-source API debugging ecosystem offering a sleek web and desktop interface for inspecting REST, GraphQL, WebSocket, SSE, and MQTT streams.
-
-
-
-- **[Coroot](https://github.com)**  
-
-  Open-source eBPF-based observability and debugging platform that automatically builds service dependency maps, profiles code, and pinpoints database/network bottlenecks with zero code changes.
-
-
-
-- **[Parca](https://github.com)**  
-
-  Open-source continuous profiling tool powered by eBPF that tracks CPU and memory usage across every container and process over time without instrumentation overhead.
-
-
-
-- **[Netdata](https://github.com)**  
-
+- **[Netdata](https://github.com/netdata/netdata)** [![GitHub stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
   High-resolution, zero-configuration open-source real-time infrastructure and application monitoring agent providing per-second metrics and interactive troubleshooting charts.
 
+- **[Hoppscotch](https://github.com/hoppscotch/hoppscotch)** [![GitHub stars](https://img.shields.io/github/stars/hoppscotch/hoppscotch?style=social&color=white)](https://github.com/hoppscotch/hoppscotch/stargazers)  
+  Lightweight, open-source API debugging ecosystem offering a sleek web and desktop interface for inspecting REST, GraphQL, WebSocket, SSE, and MQTT streams.
 
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+  CNCF graduated open-source systems monitoring and alerting toolkit featuring a multi-dimensional time-series data model and PromQL query language.
 
-### Additional Strong Open-Source Options
+- **[Bruno](https://github.com/usebruno/bruno)** [![GitHub stars](https://img.shields.io/github/stars/usebruno/bruno?style=social&color=white)](https://github.com/usebruno/bruno/stargazers)  
+  Fast, Git-friendly, offline-first open-source API client storing requests in plain-text `.bru` files for local API debugging and automated assertion testing.
 
+- **[mitmproxy](https://github.com/mitmproxy/mitmproxy)** [![GitHub stars](https://img.shields.io/github/stars/mitmproxy/mitmproxy?style=social&color=white)](https://github.com/mitmproxy/mitmproxy/stargazers)  
+  Interactive, SSL/TLS-capable open-source intercepting HTTP/HTTPS proxy with terminal, web, and Python scripting interfaces for inspecting and replaying API traffic in real time.
 
+- **[Sentry (Self-Hosted Open-Source Core)](https://github.com/getsentry/sentry)** [![GitHub stars](https://img.shields.io/github/stars/getsentry/sentry?style=social&color=white)](https://github.com/getsentry/sentry/stargazers)  
+  Industry-standard open-source error monitoring and performance debugging platform capturing stack traces, breadcrumbs, and profiling data across 100+ languages and frameworks.
 
-- **[Zipkin](https://github.com)** — Lightweight open-source distributed tracing system designed to gather timing data needed to troubleshoot latency problems in service architectures.
+- **[Langfuse](https://github.com/langfuse/langfuse)** [![GitHub stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white)](https://github.com/langfuse/langfuse/stargazers)  
+  Open-source LLM engineering and AI observability platform providing nested trace debugging, prompt management, evaluations, and cost/latency analytics.
 
-- **[Apache SkyWalking](https://github.com)** — Comprehensive open-source APM and observability platform designed specifically for microservices, cloud-native, and container-based architectures.
+- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+  Open-source, OpenTelemetry-native APM and observability platform built on ClickHouse unifying distributed traces, logs, metrics, and exception tracking as a self-hosted alternative to Datadog and New Relic.
 
-- **[Dozzle](https://github.com)** — Lightweight, real-time web-based Docker log viewer with live search, regex filtering, and multi-host container debugging.
+- **[Grafana k6](https://github.com/grafana/k6)** [![GitHub stars](https://img.shields.io/github/stars/grafana/k6?style=social&color=white)](https://github.com/grafana/k6/stargazers)  
+  Modern open-source developer load and synthetic testing CLI using JavaScript to reproduce race conditions and latency spikes under load.
 
-- **[Inngest (Open-Source Event & Workflow Debugger)](https://github.com)** — Open-source durable workflow and background job engine featuring a local dev server UI for inspecting step traces, payloads, and retries.
+- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+  Horizontally scalable, multi-tenant open-source log aggregation system inspired by Prometheus that indexes only metadata labels for fast, cost-effective developer log debugging.
 
-- **[k6 (Grafana k6)](https://github.com)** — Modern open-source developer load and synthetic testing CLI using JavaScript to reproduce race conditions and latency spikes under load.
+- **[Apache SkyWalking](https://github.com/apache/skywalking)** [![GitHub stars](https://img.shields.io/github/stars/apache/skywalking?style=social&color=white)](https://github.com/apache/skywalking/stargazers)  
+  Comprehensive open-source APM and observability platform designed specifically for microservices, cloud-native, and container-based architectures.
+
+- **[Jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers)  
+  CNCF graduated open-source distributed tracing system originally created at Uber for monitoring and troubleshooting complex microservices architectures, root-cause analysis, and latency optimization.
+
+- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+  Cloud-native open-source observability platform built in Rust for logs, metrics, traces, and RUM with significantly lower storage costs.
+
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+  High-performance, end-to-end observability data pipeline built in Rust for collecting, transforming, and routing logs and metrics.
+
+- **[Zipkin](https://github.com/openzipkin/zipkin)** [![GitHub stars](https://img.shields.io/github/stars/openzipkin/zipkin?style=social&color=white)](https://github.com/openzipkin/zipkin/stargazers)  
+  Lightweight open-source distributed tracing system designed to gather timing data needed to troubleshoot latency problems in service architectures.
+
+- **[Dozzle](https://github.com/amir20/dozzle)** [![GitHub stars](https://img.shields.io/github/stars/amir20/dozzle?style=social&color=white)](https://github.com/amir20/dozzle/stargazers)  
+  Lightweight, real-time web-based Docker log viewer with live search, regex filtering, and multi-host container debugging.
+
+- **[OpenReplay](https://github.com/openreplay/openreplay)** [![GitHub stars](https://img.shields.io/github/stars/openreplay/openreplay?style=social&color=white)](https://github.com/openreplay/openreplay/stargazers)  
+  Self-hosted, open-source session replay and developer debugging suite recording user sessions alongside network payloads, console logs, state stores, and performance metrics.
+
+- **[Gatus](https://github.com/TwiN/gatus)** [![GitHub stars](https://img.shields.io/github/stars/TwiN/gatus?style=social&color=white)](https://github.com/TwiN/gatus/stargazers)  
+  Developer-oriented open-source health dashboard and automated synthetic monitoring service configured via YAML to assert HTTP status codes, response times, JSON payloads, and TLS certificates.
+
+- **[Grafana Pyroscope](https://github.com/grafana/pyroscope)** [![GitHub stars](https://img.shields.io/github/stars/grafana/pyroscope?style=social&color=white)](https://github.com/grafana/pyroscope/stargazers)  
+  Open-source continuous profiling platform enabling developers to capture and visualize CPU, memory, and goroutine flame graphs down to exact lines of code in production.
+
+- **[HyperDX](https://github.com/hyperdxio/hyperdx)** [![GitHub stars](https://img.shields.io/github/stars/hyperdxio/hyperdx?style=social&color=white)](https://github.com/hyperdxio/hyperdx/stargazers)  
+  Open-source developer-friendly observability platform built on ClickHouse and OpenTelemetry that correlates session replays, logs, traces, and metrics in one interface.
+
+- **[Highlight.io](https://github.com/highlight/highlight)** [![GitHub stars](https://img.shields.io/github/stars/highlight/highlight?style=social&color=white)](https://github.com/highlight/highlight/stargazers)  
+  Open-source, full-stack monitoring platform combining session replay, error monitoring, logging, and OpenTelemetry tracing in a unified developer workspace.
+
+- **[Coroot](https://github.com/coroot/coroot)** [![GitHub stars](https://img.shields.io/github/stars/coroot/coroot?style=social&color=white)](https://github.com/coroot/coroot/stargazers)  
+  Open-source eBPF-based observability and debugging platform that automatically builds service dependency maps, profiles code, and pinpoints database/network bottlenecks with zero code changes.
+
+- **[OpenTelemetry (OTel Collector)](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
+  CNCF vendor-neutral open-source observability framework providing unified APIs, SDKs, and collectors for instrumenting and exporting traces, metrics, and logs.
+
+- **[Pixie](https://github.com/pixie-io/pixie)** [![GitHub stars](https://img.shields.io/github/stars/pixie-io/pixie?style=social&color=white)](https://github.com/pixie-io/pixie/stargazers)  
+  CNCF open-source Kubernetes observability tool using eBPF to automatically capture telemetry, service maps, and request/response payloads without manual instrumentation.
+
+- **[Inngest (Event & Workflow Debugger)](https://github.com/inngest/inngest)** [![GitHub stars](https://img.shields.io/github/stars/inngest/inngest?style=social&color=white)](https://github.com/inngest/inngest/stargazers)  
+  Open-source durable workflow and background job engine featuring a local dev server UI for inspecting step traces, payloads, and retries.
+
+- **[Grafana Tempo](https://github.com/grafana/tempo)** [![GitHub stars](https://img.shields.io/github/stars/grafana/tempo?style=social&color=white)](https://github.com/grafana/tempo/stargazers)  
+  High-scale, open-source distributed tracing backend requiring only object storage (S3/GCS/MinIO) and integrating seamlessly with Grafana, Loki, and Prometheus.
+
+- **[Parca](https://github.com/parca-dev/parca)** [![GitHub stars](https://img.shields.io/github/stars/parca-dev/parca?style=social&color=white)](https://github.com/parca-dev/parca/stargazers)  
+  Open-source continuous profiling tool powered by eBPF that tracks CPU and memory usage across every container and process over time without instrumentation overhead.
+
+- **[Svix (Webhook Debugging & Delivery)](https://github.com/svix/svix-webhooks)** [![GitHub stars](https://img.shields.io/github/stars/svix/svix-webhooks?style=social&color=white)](https://github.com/svix/svix-webhooks/stargazers)  
+  Open-source enterprise-grade webhook sending and debugging service providing payload inspection, automatic retries, signature verification, and local forwarding.
+
+- **[GlitchTip](https://gitlab.com/glitchtip/glitchtip-backend)** [![GitLab stars](https://img.shields.io/gitlab/stars/glitchtip%2Fglitchtip-backend?style=social&color=white)](https://gitlab.com/glitchtip/glitchtip-backend/-/starrers)  
+  Lightweight, open-source error tracking, uptime monitoring, and performance alerting platform designed as a simple, Sentry-SDK-compatible alternative.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Developer-Monitoring-Debugging&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Developer-Monitoring-Debugging&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Developer Monitoring & Debugging**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing new tools or updates via Pull Requests
+- 📢 **Sharing** it with your engineering, SRE, and DevOps teams
+- ☕ **[Buying me a coffee / Sponsoring on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and curation!
